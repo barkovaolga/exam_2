@@ -1,0 +1,179 @@
+// --------------------- Custom Classes ---------------------
+@use "mixins" as m;
+@use "vars" as v;
+.slider {
+  position: relative;
+
+  &__content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    text-align: center;
+    color: #fff;
+    padding: 24px;
+    &__title {
+      @include m.text-title(80px, 700, 100%, 10%);
+      margin-bottom: 20px;
+      @media screen and (max-width: 576px) {
+        @include m.text-title(45px, 700, 100%, 10%);
+      }
+    }
+    &__subtitle {
+      @include m.text-title(18px, 400, 100%, 30%);
+    }
+  }
+
+  &-slide {
+    position: relative;
+    height: 800px;
+    @media screen and (max-width: 576px) {
+      height: 600px;
+    }
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(
+        rgba(54, 48, 31, 0.204),
+        rgba(42, 32, 20, 0.64)
+      );
+    }
+    &__img {
+      object-fit: cover;
+      width: 100%;
+      height: 100%;
+    }
+  }
+}
+
+// ------------------------- Default Classes ---------------------
+
+.slick-dots {
+  padding-left: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  position: absolute;
+  top: 50%;
+  right: 33px;
+  transform: translateY(-50%);
+  @media screen and (max-width: 576px) {
+    display: none !important;
+  }
+  li {
+    &.slick-active {
+      button {
+        background-color: antiquewhite;
+      }
+    }
+  }
+
+  button {
+    font-size: 0;
+    background: #39575196;
+    border: 1px solid #ffddff;
+    width: 10px;
+    height: 10px;
+    padding: 0;
+    border-radius: 50%;
+    box-shadow: 0 0 6px 0px #4e6a6c;
+    cursor: pointer;
+  }
+}
+
+.slick-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  font-size: 0;
+  border: none;
+  background: #525c5d;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+
+  &::before {
+    content: "<";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 30px;
+    color: #fff;
+  }
+}
+
+.slick-prev {
+  left: 30px;
+}
+
+.slick-next {
+  left: none;
+  right: 30px;
+
+  &::before {
+    content: ">";
+  }
+}
+
+.news {
+  .slick-list {
+    margin: 0 -15px;
+  }
+  .slick-slide {
+    padding: 0;
+  }
+
+  .slick-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+
+    width: 40px;
+    height: 40px;
+
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+
+    background: transparent;
+    color: transparent;
+    cursor: pointer;
+  }
+  .slick-prev {
+    left: -60px;
+  }
+  .slick-next {
+    right: -60px;
+  }
+
+  .slick-prev::before,
+  .slick-next::before {
+    color: #fff;
+    font-size: 20px;
+  }
+
+  .slick-dots {
+    margin-top: 40px;
+    text-align: center;
+    flex-direction: row;
+    top: 100%;
+    right: 50%;
+    transform: translateX(50%);
+  }
+  .slick-dots li button:before {
+    font-size: 10px;
+    color: rgba(255, 255, 255, 0.5);
+  }
+  .slick-dots li.slick-active button:before {
+    color: #fff;
+  }
+}

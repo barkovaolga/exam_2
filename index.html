@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Exam_2</title>
+        <link rel="stylesheet" type="text/css"
+            href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+        <link rel="stylesheet" href="./css/main.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+            rel="stylesheet">
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/simplelightbox/dist/simple-lightbox.min.css">
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+        crossorigin=""/>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    </head>
+
+    <body>
+        <header class="header">
+            <div class="container flex-container">
+                <div class="logo">
+                    <a href="#">
+                        <img src="./assets/img/Logo.png"
+                            alt="Logo Company">
+                    </a>
+                </div>
+                <nav class="nav">
+                    <div class="burger" id="burger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+                    <ul class="menu">
+                        <li class="menu__item">
+                            <a href="#about"
+                                class="menu__link">ABOUT US</a>
+                        </li>
+                        <li class="menu__item">
+                            <a href="#projects"
+                                class="menu__link">PROJECTS</a>
+                        </li>
+                        <li class="menu__item">
+                            <a href="#news"
+                                class="menu__link">NEWS</a>
+                        </li>
+                        <li class="menu__item">
+                            <a href="#contact"
+                                class="menu__link">CONTACT</a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="social">
+                    <a href="#" class="social__icon">
+                        <img src="./assets/img/instagram.png"
+                            alt="Instagram">
+                    </a>
+                    <a href="#" class="social__icon">
+                        <img src="./assets/img/facebook.png"
+                            alt="Facebook">
+                    </a>
+                    <a href="#" class="social__icon">
+                        <img src="./assets/img/twiter.png"
+                            alt="Twitter">
+                    </a>
+                </div>
+            </div>
+        </header>
+        <main>
+            <section class="hero" id="about">
+                <div class="slider">
+                    <div class="slider-slide">
+                        <div class="slider__content sl-content">
+                            <h2 class="slider__content__title">ELEGANCE IN SIMPLICITY</h2>
+                            <h4 class="slider__content__subtitle">Discover refined fashion in neutral tones</h4>
+                        </div>
+                        <img src="./assets/img/hero/slider.jpg" alt
+                            class="slider-slide__img">
+                        <div class="btn">
+                            <a href="#next" class="scroll-down" id="scrollDown"><img src="./assets/img/hero/.png" alt=""> </a>
+                        </div>
+                    </div>
+                    
+                    <div class="slider-slide">
+                        <div class="slider__content sl-content">
+                            <h2 class="slider__content__title">NEW SEASON COLLECTION</h2>
+                            <h4 class="slider__content__subtitle">Discover soft textures and natural tones</h4>
+                        </div>
+                        <img src="./assets/img/hero/three_slider.png" alt
+                            class="slider-slide__img">
+                    
+                            <a href="#next" class="scroll-down" id="scrollDown"><img src="./assets/img/hero/.png" alt=""> </a>
+                
+                    </div>
+                    <div class="slider-slide">
+                        <div class="slider__content sl-content">
+                            <h2 class="slider__content__title">LESS IS MORE</h2>
+                            <h4 class="slider__content__subtitle">Minimal design. Maximum style</h4>
+                        </div>
+                        <img src="./assets/img/hero/four_slider.png" alt
+                            class="slider-slide__img">
+                            <a href="#next" class="scroll-down" id="scrollDown"><img src="./assets/img/hero/.png" alt=""> </a>
+                    </div>
+                    <div class="slider-slide">
+                        <div class="slider__content sl-content">
+                            <h2 class="slider__content__title">URBAN ELEGANCE</h2>
+                            <h4 class="slider__content__subtitle">Designed for the rhythm of the city</h4>
+                        </div>
+                        <img src="./assets/img/hero/fife_slider.png" alt
+                            class="slider-slide__img">
+                            <a href="#next" class="scroll-down" id="scrollDown"><img src="./assets/img/hero/.png" alt=""> </a>
+                    </div>
+                    <div class="slider-slide">
+                        <div class="slider__content sl-content">
+                            <h2 class="slider__content__title">PURE LUXURY</h2>
+                            <h4 class="slider__content__subtitle">Crafted with attention to every detail</h4>
+                        </div>
+                        <img src="./assets/img/hero/six_slider.png" alt
+                            class="slider-slide__img">
+                            <a href="#next" class="scroll-down" id="scrollDown"><img src="./assets/img/hero/.png" alt=""> </a>
+                    </div>
+                    <div class="slider-slide">
+                        
+                        <img src="./assets/img/hero/two_slider.png" alt
+                            class="slider-slide__img">
+                            <a href="#next" class="scroll-down" id="scrollDown"><img src="./assets/img/hero/.png" alt=""> </a>
+                    </div>
+                </div>
+            </section>
+            <section class="projects" id="projects">
+                <div class="container">
+
+                    <h2 class="title ">What We Do</h2>
+
+                    <div class="projects__list">
+
+                        <!-- item -->
+                        <div class="projects__item">
+                            <div class="projects__image"><img
+                                    src="./assets/img/what1.png" alt></div>
+
+                            <div class="projects__content">
+                                <h3 class="projects__subtitle">Autumn Essentials</h3>
+                                <h2 class="projects__title">NEW COLLECTION</h2>
+                                <p class="projects__text">
+                                    Discover warm textures and soft silhouettes crafted for everyday elegance.
+                                    Each piece is designed to combine comfort, quality, and timeless style in every detail.
+                                </p>
+                                <div class="projects__more">
+                                    <p  class="projects__text">
+                                    Our collection is carefully curated to bring harmony between style and functionality.
+                                    Natural fabrics, refined cuts, and neutral tones make every outfit effortlessly elegant.
+                                    </p>
+                                </div>
+                                <button class="btn projects__btn">More
+                                    Details</button>
+                                <span class="projects__location"> <a href="https://goo.gl/maps/iqeMzAVgSWth5H1N6"><i class="fa-solid fa-location-dot"></i>
+                                New York City, United States - 1776 feet </a> </span>
+                            </div>
+                        </div>
+                        <div class="projects__item projects__item-reverse">
+                            <div class="projects__image"><img
+                                    src="./assets/img/what2.jpg"
+                                    alt></div>
+
+                            <div class="projects__content">
+                                <h3
+                                    class="projects__subtitle">Modern Classics</h3>
+                                <h2 class="projects__title">URBAN STYLE</h2>
+                                <p class="projects__text">
+                                    A balance of comfort and sophistication for city life.
+                                    Inspired by modern architecture and dynamic lifestyles, our designs reflect confidence and individuality.
+                                </p>
+                                <div class="projects__more">
+                                <p  class="projects__text">
+                                Designed for modern urban life, these looks adapt to your daily rhythm.
+                                From work to evening, they keep your style consistent and confident.
+                                </p>
+                            </div>
+                                <button class="btn projects__btn">More
+                                    Details</button>
+                                <span class="projects__location"><a href="https://goo.gl/maps/iqeMzAVgSWth5H1N6"> <i class="fa-solid fa-location-dot"></i> Hong Kong - 1588 feet
+                                </a></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="news" id="news">
+                <div class="container">
+
+                    <h2 class="news-title title ">Latest
+                        News</h2>
+
+                    <div class="news__viewport">
+                        <div class="news__list">
+
+                            <article class="news-card">
+                                <div class="news-card__image"><img
+                                        src="./assets/img/news/1.png"
+                                        alt></div>
+                                <div class="news-card__content">
+                                    <h3 class="news-card__title">How to build a neutral wardrobe</h3>
+                                    <p class="news-card__text">Soft tones and clean silhouettes create a timeless everyday look.</p>
+                                </div>
+                                    <div class="news-card__author">
+                                        <div
+                                            class="news-card__avatar"><img
+                                                src="./assets/img/news/blogers/1.png"
+                                                alt></div>
+                                        <div>
+                                            <span
+                                                class="news-card__name">Alja
+                                                Brun</span>
+                                            <span class="news-card__date">20
+                                                Nov
+                                                2020</span>
+                                        </div>
+                                    
+                                </div>
+                            </article>
+                            <article class="news-card">
+                                <div class="news-card__image"><img
+                                        src="./assets/img/news/2.png"
+                                        alt></div>
+                                <div class="news-card__content">
+                                    <h3 class="news-card__title">Autumn layering guide</h3>
+                                    <p class="news-card__text">Combine textures and fabrics for a warm and stylish outfit.</p>
+                                </div>
+                                    <div class="news-card__author">
+                                        <div
+                                            class="news-card__avatar"><img
+                                                src="./assets/img/news/blogers/2.png"
+                                                alt></div>
+                                        <div>
+                                            <span
+                                                class="news-card__name">Emma Clarke</span>
+                                            <span class="news-card__date">2
+                                                Jan
+                                                2024</span>
+                                        </div>
+                                    
+                                </div>
+                            </article>
+                            <article class="news-card">
+                                <div class="news-card__image"><img
+                                        src="./assets/img/news/3.png"
+                                        alt></div>
+                                <div class="news-card__content">
+                                    <h3 class="news-card__title">Minimalism in fashion</h3>
+                                    <p class="news-card__text">Less details — more elegance and confidence</p>
+                                </div>
+                                    <div class="news-card__author">
+                                        <div
+                                            class="news-card__avatar"><img
+                                                src="./assets/img/news/blogers/3.png"
+                                                alt></div>
+                                        <div>
+                                            <span
+                                                class="news-card__name">Olivia Stone</span>
+                                            <span class="news-card__date">23 Dec 2025</span>
+                                        </div>
+                                    
+                                </div>
+                            </article>
+                            <article class="news-card">
+                                <div class="news-card__image"><img
+                                        src="./assets/img/news/4.png"
+                                        alt></div>
+                                <div class="news-card__content">
+                                    <h3 class="news-card__title">Street style inspiration</h3>
+                                    <p class="news-card__text">Modern looks inspired by urban lifestyle.</p>
+                                </div>
+                                    <div class="news-card__author">
+                                        <div
+                                            class="news-card__avatar"><img
+                                                src="./assets/img/news/blogers/4.png"
+                                                alt></div>
+                                        <div>
+                                            <span
+                                                class="news-card__name">Lily Bennett</span>
+                                            <span class="news-card__date">20
+                                                Jan
+                                                2020</span>
+                                        </div>
+                                    
+                                </div>
+                            </article>
+                            <article class="news-card">
+                                <div class="news-card__image"><img
+                                        src="./assets/img/news/5.png"
+                                        alt></div>
+                                <div class="news-card__content">
+                                    <h3 class="news-card__title">Capsule wardrobe basics</h3>
+                                    <p class="news-card__text">Create multiple outfits with fewer.</p>
+                                </div>
+                                    <div class="news-card__author">
+                                        <div
+                                            class="news-card__avatar"><img
+                                                src="./assets/img/news/blogers/5.png"
+                                                alt></div>
+                                        <div>
+                                            <span
+                                                class="news-card__name">Chloe Martin</span>
+                                            <span class="news-card__date">13 Dec 2019</span>
+                                        </div>
+                                </div>
+                            </article>
+                            <article class="news-card">
+                                <div class="news-card__image"><img
+                                        src="./assets/img/news/6.png"
+                                        alt></div>
+                                <div class="news-card__content">
+                                    <h3 class="news-card__title">Accessories that matter</h3>
+                                    <p class="news-card__text">Details complete your outfit and define your style.</p>
+                                </div>
+                                    <div class="news-card__author">
+                                        <div
+                                            class="news-card__avatar"><img
+                                                src="./assets/img/news/blogers/6.png"
+                                                alt></div>
+                                        <div>
+                                            <span
+                                                class="news-card__name">Ava Collins</span>
+                                            <span class="news-card__date">1
+                                                Jan
+                                                2023</span>
+                                        </div>
+                                    
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="gallery">
+                <div class="container">
+                    <h2 class="gallery__title title">Gallery</h2>
+                    <div class="gallery__grid">
+                        <a
+                                href="./assets/img/1.png" class="gallery__item gallery__item--big"><img
+                                    src="./assets/img/1.png"
+                                    alt>
+                                    <span class="zoom-icon">
+                                    <svg width="70" height="70" viewBox="0 0 70 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M28.4375 52.5C31.5974 52.5 34.7264 51.8776 37.6458 50.6684C40.5652 49.4591 43.2178 47.6867 45.4523 45.4523C47.6867 43.2178 49.4591 40.5652 50.6684 37.6458C51.8776 34.7264 52.5 31.5974 52.5 28.4375C52.5 25.2776 51.8776 22.1486 50.6684 19.2292C49.4591 16.3098 47.6867 13.6572 45.4523 11.4227C43.2178 9.18833 40.5652 7.4159 37.6458 6.20665C34.7264 4.9974 31.5974 4.375 28.4375 4.375C22.0557 4.375 15.9353 6.91015 11.4227 11.4227C6.91015 15.9353 4.375 22.0557 4.375 28.4375C4.375 34.8193 6.91015 40.9397 11.4227 45.4523C15.9353 49.9649 22.0557 52.5 28.4375 52.5ZM56.875 28.4375C56.875 35.9796 53.8789 43.2128 48.5458 48.5458C43.2128 53.8789 35.9796 56.875 28.4375 56.875C20.8954 56.875 13.6622 53.8789 8.32915 48.5458C2.99609 43.2128 0 35.9796 0 28.4375C0 20.8954 2.99609 13.6622 8.32915 8.32915C13.6622 2.99609 20.8954 0 28.4375 0C35.9796 0 43.2128 2.99609 48.5458 8.32915C53.8789 13.6622 56.875 20.8954 56.875 28.4375Z" fill="white"/>
+                                <path d="M45.255 51.3714C45.3863 51.5464 45.5263 51.7126 45.6838 51.8745L62.5275 68.7182C63.3479 69.5392 64.4607 70.0006 65.6213 70.001C66.7818 70.0014 67.895 69.5408 68.7159 68.7204C69.5369 67.9001 69.9983 66.7872 69.9987 65.6267C69.9991 64.4661 69.5385 63.3529 68.7181 62.532L51.8744 45.6882C51.718 45.5299 51.5498 45.3836 51.3713 45.2507C49.655 47.5908 47.5927 49.6561 45.255 51.3757V51.3714Z" fill="white"/>
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M28.4375 13.125C29.0177 13.125 29.5741 13.3555 29.9843 13.7657C30.3945 14.1759 30.625 14.7323 30.625 15.3125V26.25H41.5625C42.1427 26.25 42.6991 26.4805 43.1093 26.8907C43.5195 27.3009 43.75 27.8573 43.75 28.4375C43.75 29.0177 43.5195 29.5741 43.1093 29.9843C42.6991 30.3945 42.1427 30.625 41.5625 30.625H30.625V41.5625C30.625 42.1427 30.3945 42.6991 29.9843 43.1093C29.5741 43.5195 29.0177 43.75 28.4375 43.75C27.8573 43.75 27.3009 43.5195 26.8907 43.1093C26.4805 42.6991 26.25 42.1427 26.25 41.5625V30.625H15.3125C14.7323 30.625 14.1759 30.3945 13.7657 29.9843C13.3555 29.5741 13.125 29.0177 13.125 28.4375C13.125 27.8573 13.3555 27.3009 13.7657 26.8907C14.1759 26.4805 14.7323 26.25 15.3125 26.25H26.25V15.3125C26.25 14.7323 26.4805 14.1759 26.8907 13.7657C27.3009 13.3555 27.8573 13.125 28.4375 13.125Z" fill="white"/>
+                                </svg>
+
+                                </span></a>
+                                <a href="./assets/img/2.png" class="gallery__item"><img
+                                    src="./assets/img/2.png" alt></a>
+                                    <a
+                                href="./assets/img/3.png" class="gallery__item"><img
+                                    src="./assets/img/3.png" alt></a>
+                                    <a
+                                href="./assets/img/4.png" class="gallery__item"><img
+                                    src="./assets/img/4.png" alt></a>
+                                    <a
+                                href="./assets/img/5.png" class="gallery__item"><img
+                                    src="./assets/img/5.png" alt></a></div>
+                    </div>
+                    <button class="btn gallery__btn">See More</button>
+                </div>
+            </section>
+            <section class="map" id="contact">
+                <div class="map"  id="map"></div>
+                </section>
+            <section class="contact" >
+                <div class="contact__card">
+                    <h2 class="contact__title title">Get in Touch</h2>
+                    <div class="contact__content">
+                        <div class="contact__info">
+                            <p class="contact__text"><i class="fa-solid fa-location-dot"></i>91 Nolan Extensions Suite
+                            670</p>
+                            <p class="contact__text"><i class="fa-solid fa-phone"></i></i>+001 356 868 2454</p>
+                            <p class="contact__text"><i class="fa-solid fa-envelope"></i></i>monticello@service.com</p>
+                            <p class="contact__text"><i class="fa-solid fa-clock"></i>From 07:05AM to 19:30PM</p>
+                        </div>
+
+                        <form class="contact__form">
+                        <input type="text" name="name" class="contact__input" placeholder="Name" required>
+                        <input type="email" name="email" class="contact__input" placeholder="Email" required>
+                        <button type="submit" class="btn contact__btn">Submit</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="container footer__container">
+                <div class="footer__content">
+                <div class="logo">
+                    <a href="#">
+                        <img src="./assets/img/Logo.png"
+                            alt="Logo Company">
+                    </a>
+                </div>
+
+                <div class="social footer__social">
+                    <a href="#" class="social__icon">
+                        <img src="./assets/img/instagram.png"
+                            alt="Instagram">
+                    </a>
+
+                    <a href="#" class="social__icon">
+                        <img src="./assets/img/facebook.png"
+                            alt="Facebook">
+                    </a>
+                    <a href="#" class="social__icon">
+                        <img src="./assets/img/twiter.png"
+                            alt="Twitter">
+                    </a>
+                </div>
+                </div>
+                <p class="footer__copy">Copyrights © 2020 Montichello</p>
+            </div>
+        </footer>
+        <div class="popup" id="popup">
+            <div class="popup__content">
+            <p class="popup__text"></p>
+            <button class="popup__close">OK</button>
+            </div>
+        </div>
+        <script
+            src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script type="text/javascript"
+            src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+        <script
+            src="https://cdn.jsdelivr.net/npm/simplelightbox/dist/simple-lightbox.min.js"></script>
+            <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+            crossorigin=""></script> 
+        <script src="./js/slick-slider.js"></script>
+        <script src="./js/main.js"></script>
+    </body>
+</html>
