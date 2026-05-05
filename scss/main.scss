@@ -12,7 +12,7 @@ body {
   font-size: v.$main-font-size;
   font-family: v.$font-text;
   color: v.$color;
-  // overflow-x: hidden;
+  scroll-behavior: smooth;
 }
 .container {
   max-width: 1170px;
@@ -151,7 +151,7 @@ body {
     cursor: pointer;
     z-index: 1001;
     width: 30px;
-    height: 20px;
+    height: 40px;
     padding-bottom: 33px;
     & span {
       display: block;
@@ -163,13 +163,13 @@ body {
       background: #ffffff;
     }
     &.active span:nth-child(1) {
-      transform: rotate(45deg) translateY(8px);
+      transform: rotate(45deg) translateY(11px);
     }
     &.active span:nth-child(2) {
       opacity: 0;
     }
     &.active span:nth-child(3) {
-      transform: rotate(-45deg) translateY(-8px);
+      transform: rotate(-45deg) translateY(-11px);
     }
   }
 }
@@ -222,7 +222,7 @@ body {
       }
     }
     &-reverse .projects__image {
-      transform: translateX(140px); /* наоборот */
+      transform: translateX(140px);
       @media (max-width: 768px) {
         transform: none;
       }
@@ -265,7 +265,7 @@ body {
   }
   &__image {
     width: 100%;
-    height: 470px; /* или как в макете */
+    height: 470px;
     overflow: hidden;
     position: relative;
     z-index: 2;
@@ -290,9 +290,9 @@ body {
   }
   &__content {
     max-width: 470px;
-    // flex: 0 0 50%;
 
     @media screen and (max-width: 768px) {
+      text-align: center;
     }
   }
   &__subtitle {
@@ -316,7 +316,6 @@ body {
     @media (max-width: 768px) {
       @include m.text-title(32px, 700, 100%, 0%);
     }
-
     @media (max-width: 576px) {
       @include m.text-title(26px, 700, 100%, 0%);
     }
@@ -398,7 +397,6 @@ body {
 .news {
   padding: 120px 0;
   background: linear-gradient(100deg, #edd79acb, #684d25);
-
   position: relative;
   overflow: hidden;
   padding-bottom: 170px;
@@ -484,7 +482,6 @@ body {
       @include m.text(18px, 400, 100%, 0%);
     }
 
-    /* ===== AUTHOR ===== */
     &__author {
       display: flex;
       align-items: center;
@@ -558,7 +555,7 @@ body {
       margin-bottom: 30px;
       grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
       gap: 15px;
-      grid-auto-rows: 180px;
+      grid-row: span 1;
     }
   }
   &__item {
@@ -583,7 +580,6 @@ body {
       transition: transform 0.4s ease;
     }
   }
-  /* кнопка */
   &__btn {
     padding: 12px 30px;
     border: 1px solid #2c2115;
@@ -624,7 +620,6 @@ body {
   @media (max-width: 768px) {
     height: 600px;
   }
-
   @media (max-width: 576px) {
     height: 400px;
   }
@@ -703,6 +698,10 @@ body {
     flex-direction: column;
     gap: 20px;
     flex: 1;
+    @media (max-width: 767px) {
+      text-align: center;
+      display: block;
+    }
   }
   &__input {
     border: none;
@@ -714,6 +713,9 @@ body {
     @include m.text-title(18px, 400, 28px, 0%);
     width: 100%;
     box-sizing: border-box;
+    @media (max-width: 767px) {
+      margin-bottom: 15px;
+    }
     &:focus {
       border-color: #3a2e19;
     }
@@ -732,7 +734,8 @@ body {
     @media (max-width: 767px) {
       font-size: 14px;
       height: 38px;
-      margin-left: 100px;
+      margin-left: 0px;
+      margin-top: 20px;
     }
     &:hover {
       background: #2d2319;
@@ -773,7 +776,7 @@ body {
 .footer {
   background: linear-gradient(80deg, #684d25, #edd79acb);
   height: 549px;
-  margin-top: -150px; /* ВАЖНО: поднимает на карту */
+  margin-top: -150px;
   padding: 120px 20px 40px;
   position: relative;
   z-index: 0;
